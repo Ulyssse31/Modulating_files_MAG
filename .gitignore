@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.so
+.venv/
+venv/
+env/
+.env
+.Python
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / JS (if tooling is ever added)
+node_modules/
+npm-debug.log*
+
+# Generated demo file (re-run examples/create_demo.py to regenerate)
+examples/demo.mag
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Temp
+*.tmp
+*.bak
