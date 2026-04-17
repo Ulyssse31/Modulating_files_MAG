@@ -1,0 +1,6 @@
+# No external dependencies required for core tools.
+# The tools/mag_creator.py, tools/mag_reader.py, and tools/mag_validator.py
+# use only the Python standard library.
+#
+# Optional: install for development / testing
+pytest>=7.0
